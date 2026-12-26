@@ -74,7 +74,7 @@ class Ogre(Enemy):
     def __init__(self):
         super().__init__('Ogre', 10, 3, 0.3)
         self.base_attack_damage = self.attack_damage
-        self.attack_boost = 4
+        self.attack_damage_boost = 4
 
     def talk(self):
         print('The Ogre thrashes his fists and grunts loudly.')
@@ -83,8 +83,8 @@ class Ogre(Enemy):
         did_special_attack_work = random() < 0.2
         
         if did_special_attack_work:
-            self.attack_damage += self.attack_boost
-            print(f'Ogre attack has increased by {self.attack_boost}!')
+            self.attack_damage += self.attack_damage_boost
+            print(f'Ogre attack has increased by {self.attack_damage_boost}!')
         else: 
             print('Ogre special attack failed.')
 
