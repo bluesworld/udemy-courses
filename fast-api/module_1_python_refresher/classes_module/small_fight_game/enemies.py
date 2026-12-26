@@ -85,6 +85,8 @@ class Ogre(Enemy):
         if did_special_attack_work:
             self.attack_damage += self.attack_boost
             print(f'Ogre attack has increased by {self.attack_boost}!')
+        else: 
+            print('Ogre special attack failed.')
 
     def round_concluded(self):
         self.attack_damage = self.base_attack_damage

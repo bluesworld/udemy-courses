@@ -25,6 +25,7 @@ def battle(e1: Enemy, e2: Enemy):
                 attacked.health_points -= attacker.attack_damage
             else:
                 attacker.attack_miss()
+            print(f'{attacked.get_type_of_enemy()} has {attacked.health_points} HP left.')
 
         e1.special_attack()
         e2.special_attack()
@@ -35,9 +36,10 @@ def battle(e1: Enemy, e2: Enemy):
         else:
             attack(e2, e1)
             attack(e1, e2)
-
+        
         e1.round_concluded()
         e2.round_concluded()
+        print()
     else:
         print()
 
