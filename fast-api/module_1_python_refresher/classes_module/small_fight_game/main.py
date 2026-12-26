@@ -13,6 +13,7 @@ print()
 zombie.walk_forward()
 zombie.talk()
 zombie.attack()
+zombie.spread_disease()
 print()
 
 ogre.walk_forward()

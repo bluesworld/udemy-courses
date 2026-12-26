@@ -16,10 +16,10 @@ class Enemy:
 
     # Methods
     def walk_forward(self):
-        print(f'{self.__type_of_enemy} moves closer to you')
+        print(f'{self.__type_of_enemy} moves closer to you.')
 
     def attack(self):
-        print(f'{self.__type_of_enemy} attacks for {self.__attack_damage} damage')
+        print(f'{self.__type_of_enemy} attacks for {self.__attack_damage} damage.')
 
     def talk(self):
         print(f'{self.__type_of_enemy} speaks.')
@@ -31,6 +31,9 @@ class Zombie(Enemy):
 
     def talk(self):
         print('Zombie says: Graaaahhhhh. I want brains.')
+
+    def spread_disease(self):
+        print('The zombie is trying to spread infection.')
 
 class Ogre(Enemy):
     def __init__(self):
