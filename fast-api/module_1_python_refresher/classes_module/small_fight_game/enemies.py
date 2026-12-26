@@ -1,14 +1,23 @@
 class Enemy:
     def __init__(self, type_of_enemy: str, health_points: int, attack_damage: int):
-        self.type_of_enemy = type_of_enemy
-        self.health_points = health_points
-        self.attack_damage = attack_damage
+        self.__type_of_enemy = type_of_enemy
+        self.__health_points = health_points
+        self.__attack_damage = attack_damage
 
+    def get_type_of_enemy(self) -> str:
+        return self.__type_of_enemy
+
+    def get_attack_damage(self) -> int:
+        return self.__attack_damage
+
+    def get_health_points(self) -> int:
+        return self.__health_points
+        
     def walk_forward(self):
-        print(f'{self.type_of_enemy} moves closer to you')
+        print(f'{self.__type_of_enemy} moves closer to you')
 
     def attack(self):
-        print(f'{self.type_of_enemy} attacks for {self.attack_damage} damage')
+        print(f'{self.__type_of_enemy} attacks for {self.__attack_damage} damage')
     
 
 class Zombie(Enemy):
@@ -17,6 +26,13 @@ class Zombie(Enemy):
 
     def talk(self):
         print('Zombie says: Graaaahhhhh. I want brains.')
+
+class Ogre(Enemy):
+    def __init__(self):
+        super().__init__('Ogre', 20, 4)
+
+    def talk(self):
+        print('Ogre says: RAAAAHHHHHHH.')
 
     
 
