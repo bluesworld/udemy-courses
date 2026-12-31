@@ -1,3 +1,3 @@
 fn main() {
-     println!("Welcome to Blue's World");
+    println!("Welcome to Blue's World");
 }
